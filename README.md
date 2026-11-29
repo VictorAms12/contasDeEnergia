@@ -62,6 +62,9 @@ O código está organizado no pacote `poo`:
     - Métodos de relatório em `Imovel` e `ContaEnergia` retornam `String` formatada (via `StringBuilder` e `String.format`), deixando a saída de console (`IO.println`) isolada na classe `App`.
 
 ---
+## 📐 Diagrama de Classes (UML)
+
+![Diagrama de Classes](docs/diagrama.png)
 
 ## 🚀 Como Executar
 
