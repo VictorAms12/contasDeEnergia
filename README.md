@@ -64,7 +64,7 @@ O código está organizado no pacote `poo`:
 ---
 ## 📐 Diagrama de Classes (UML)
 
-![Diagrama de Classes](docs/diagrama.png)
+![Diagrama de Classes](diagrama.png)
 
 ## 🚀 Como Executar
 
